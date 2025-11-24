@@ -1,0 +1,7 @@
+com\ispp\commons\cores\R.class
+com\ispp\commons\webs\MyBatisPlusConfig.class
+com\ispp\commons\cores\PageResult.class
+com\ispp\commons\cores\BaseEntity.class
+com\ispp\commons\redis\RedisConstants.class
+com\ispp\commons\redis\RedisConfig.class
+com\ispp\commons\webs\SwaggerConfig.class

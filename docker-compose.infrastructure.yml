@@ -1,0 +1,16 @@
+version: '3.8'
+services:
+  nacos:
+    image: nacos/nacos-server:v2.3.0
+    environment:
+      - MODE=standalone
+    ports: ["8848:8848"]
+  mysql:
+    image: mysql:8.2.0
+    environment:
+      MYSQL_ROOT_PASSWORD: spp123456
+      MYSQL_DATABASE: spp_platform
+    ports: ["3306:3306"]
+  redis:
+    image: redis:7.2-alpine
+    ports: ["6379:6379"]

@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: service-business
+eureka:
+  cloud:
+    nacos:
+      discovery:
+        server-addr: localhost:8848
+  datasource:
+    url: jdbc:mysql://localhost:3306/spp_business?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai
+    username: spp_user
+    password: spp123456
+server:
+  port: 8082

@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: platform-gateway
+  cloud:
+    nacos:
+      discovery:
+        server-addr: localhost:8848
+    gateway:
+      routes:
+        - id: service-manager
+          uri: lb://service-manager
+          predicates:
+            - Path=/manager/**
+          filters:
+            - StripPrefix=1
+server:
+  port: 8080

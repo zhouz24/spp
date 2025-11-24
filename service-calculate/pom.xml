@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.spp</groupId>
+    <artifactId>service-calculate</artifactId>
+    <version>1.0-SNAPSHOT</version>
+    <name>service-calculate</name>
+    <description>SPP平台 - 计算服务</description>
+
+
+    <dependencies>
+        <!-- 公共模块 -->
+        <dependency>
+            <groupId>com.spp</groupId>
+            <artifactId>platform-common</artifactId>
+            <version>1.0.0-SNAPSHOT</version>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.cloud</groupId>
+            <artifactId>spring-cloud-commons</artifactId>
+            <version>4.1.0</version>
+        </dependency>
+    </dependencies>
+
+</project>
